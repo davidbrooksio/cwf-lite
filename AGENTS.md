@@ -75,6 +75,6 @@ relevant contract test rather than creating a new test file per class.
 ## CI
 
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) runs on every push/PR
-to `master`: install, lint, format check, build, test. Treat a red CI run as
+to `main`: install, lint, format check, build, test. Treat a red CI run as
 blocking — don't add code that only passes locally without `npm ci` from a
 clean checkout.
